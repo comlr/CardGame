@@ -1,0 +1,35 @@
+# Build directories
+build_vs2015/
+build/
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+*.vcxproj.user
+*.VC.db
+ipch/
+
+# Compiled output
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.dll
+*.exp
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# OS
+.DS_Store
+Thumbs.db
